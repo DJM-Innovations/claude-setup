@@ -1,6 +1,6 @@
 {
   "env": {
-    "ANTHROPIC_AUTH_TOKEN": "1d38768ae78c4728a9438732707b8af6.7XpLC3qro0o4ga4O",
+    "ANTHROPIC_AUTH_TOKEN": "<set locally, not committed>",
     "ANTHROPIC_BASE_URL": "http://127.0.0.1:8787",
     "API_TIMEOUT_MS": "3000000",
     "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": 1,

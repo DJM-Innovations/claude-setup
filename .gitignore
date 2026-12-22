@@ -1,0 +1,19 @@
+# Private, machine-local state: never publish
+shell-snapshots/
+session-env/
+sessions/
+plans/
+backups/
+cache/
+projects/
+history.jsonl
+todos/
+statsig/
+mcp-needs-auth-cache.json
+.last-update-result.json
+.last-cleanup
+vercel-plugin-device-id
+settings.local.json
+settings.json.*bak*
+.credentials.json
+.DS_Store
