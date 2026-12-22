@@ -101,7 +101,6 @@
     "langchain-skills@langchain-skills": true,
     "skill-creator@skillx-marketplace": true,
     "skillx@skillx-marketplace": true,
-    "superpowers@superpowers-marketplace": false,
     "vercel@claude-plugins-official": true,
     "andrej-karpathy-skills@karpathy-skills": true,
     "rust-analyzer-lsp@claude-plugins-official": true,
@@ -143,12 +142,6 @@
       "source": {
         "source": "github",
         "repo": "nextlevelbuilder/skillx"
-      }
-    },
-    "superpowers-marketplace": {
-      "source": {
-        "source": "github",
-        "repo": "obra/superpowers-marketplace"
       }
     },
     "karpathy-skills": {
