@@ -101,7 +101,7 @@
     "langchain-skills@langchain-skills": true,
     "skill-creator@skillx-marketplace": true,
     "skillx@skillx-marketplace": true,
-    "superpowers@superpowers-marketplace": true,
+    "superpowers@superpowers-marketplace": false,
     "vercel@claude-plugins-official": true,
     "andrej-karpathy-skills@karpathy-skills": true,
     "rust-analyzer-lsp@claude-plugins-official": true,
